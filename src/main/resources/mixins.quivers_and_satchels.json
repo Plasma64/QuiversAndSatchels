@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "net.plasma64.quivers_and_satchels.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "refmap": "mixins.quivers_and_satchels.refmap.json",
+  "mixins": [
+    "BowItemMixin",
+    "CrossbowItemMixin",
+    "AbstractContainerScreenMixin"
+  ],
+  "client": [
+    "AbstractContainerScreenMixin"
+  ],
+  "server": [
+
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

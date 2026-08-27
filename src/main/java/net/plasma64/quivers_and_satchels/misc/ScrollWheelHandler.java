@@ -1,0 +1,28 @@
+package net.plasma64.quivers_and_satchels.misc;
+
+import org.joml.Vector2i;
+
+public class ScrollWheelHandler {
+    private double accumulatedScrollY;
+
+    public Vector2i onMouseScroll(double delta) {
+        if (this.accumulatedScrollY != 0.0 && Math.signum(delta) != Math.signum(this.accumulatedScrollY)) {
+            this.accumulatedScrollY = 0.0;
+        }
+
+        this.accumulatedScrollY += delta;
+        int scroll = (int) this.accumulatedScrollY;
+        if (scroll == 0) {
+            return new Vector2i(0, 0);
+        } else {
+            this.accumulatedScrollY -= scroll;
+            return new Vector2i(0, scroll);
+        }
+    }
+
+    public static int getNextScrollWheelSelection(double delta, int index, int max) {
+        int direction = (int) Math.signum(delta);
+        index -= direction;
+        return (index % max + max) % max;
+    }
+}

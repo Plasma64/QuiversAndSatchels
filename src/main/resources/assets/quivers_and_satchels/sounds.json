@@ -1,0 +1,8 @@
+{
+  "item.containeritem.insert_fail": {
+    "sounds": [
+      "quivers_and_satchels:item/containeritem/insert_fail1"
+    ],
+    "subtitle": "subtitles.item.quivers_and_satchels.containeritem.insert_fail"
+  }
+}
