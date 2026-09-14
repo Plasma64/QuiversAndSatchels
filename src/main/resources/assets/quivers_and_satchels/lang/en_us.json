@@ -3,13 +3,13 @@
   "item.quivers_and_satchels.quiver": "Quiver",
   "item.quivers_and_satchels.satchel": "Satchel",
 
-  "subtitles.item.quivers_and_satchels.containeritem.insert_fail": "Container Item full",
-
   "item.quivers_and_satchels.containeritem.empty.description": "Can hold a mixed stack of items",
   "item.quivers_and_satchels.containeritem.full": "Full",
   "item.quivers_and_satchels.containeritem.empty": "Empty",
   "item.quivers_and_satchels.quiver.empty.description": "Can hold a stack of Arrows",
   "item.quivers_and_satchels.satchel.empty.description": "Can hold up to 16 Potions",
+
+  "subtitles.item.quivers_and_satchels.containeritem.insert_fail": "Container Item full",
 
   "lore.quivers_and_satchels.containeritem": "An item that can store a variety of items, up to one stack.",
   "lore.quivers_and_satchels.quiver": "An item that can store a variety of arrows, up to one stack.",

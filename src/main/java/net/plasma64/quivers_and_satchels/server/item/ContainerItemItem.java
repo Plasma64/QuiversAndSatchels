@@ -499,6 +499,20 @@ public class ContainerItemItem extends Item {
         return 0;
     }
 
+    public static boolean tryInsertIntoContainer(Player player, ItemStack itemStack) {
+        for (ItemStack container : player.getInventory().items) {
+            if (!isContainer(container)) {
+                continue;
+            }
+
+            if (tryInsert(container, itemStack) > 0) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     // Gets the items to display on screen
     public static int getItemsToShow(List<?> items) {
         int contents = items.size();

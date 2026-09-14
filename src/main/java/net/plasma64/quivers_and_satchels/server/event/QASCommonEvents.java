@@ -4,6 +4,8 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ProjectileWeaponItem;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraftforge.event.entity.living.LivingGetProjectileEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -25,6 +27,10 @@ public class QASCommonEvents {
             if (weapon.getItem() instanceof ProjectileWeaponItem projectileWeaponItem) {
                 Predicate<ItemStack> predicate = projectileWeaponItem.getAllSupportedProjectiles();
                 ItemStack offhandItemStack = ProjectileWeaponItem.getHeldProjectile(entity, predicate);
+
+                if (EnchantmentHelper.getItemEnchantmentLevel(Enchantments.INFINITY_ARROWS, weapon) > 0) {
+                    return;
+                }
 
                 if (offhandItemStack.isEmpty()) {
                     for (ItemStack inventoryStack : player.getInventory().items) {
